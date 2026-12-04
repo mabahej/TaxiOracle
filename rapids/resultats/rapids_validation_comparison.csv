@@ -1,0 +1,3 @@
+implementation,train_s,inference_s,transfer_in_s,transfer_out_s,RMSE,MAE
+scikit-learn CPU,11.2122,0.0563,0.0,0.0,25.3314,15.7306
+RAPIDS cuML GPU,1.8076,0.0372,0.0397,0.0002,26.0545,15.9613

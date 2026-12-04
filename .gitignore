@@ -1,0 +1,38 @@
+# Environnements Python et caches
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Fichiers locaux Spark / Hadoop
+spark-warehouse/
+metastore_db/
+derby.log
+spark_write_test/
+*.log
+
+# Jeux de données officiels volumineux et sorties entraînement
+data/*
+!data/.gitkeep
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+
+# Suivi MLflow local : ne pas publier les bases/artifacts
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+
+# Archives, IDE, fichiers OS
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

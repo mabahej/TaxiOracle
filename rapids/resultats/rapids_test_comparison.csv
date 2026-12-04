@@ -1,0 +1,3 @@
+implementation,test_inference_s,RMSE,MAE
+scikit-learn CPU,0.0609,26.2975,16.2519
+RAPIDS cuML GPU,0.0036,26.7115,16.3682

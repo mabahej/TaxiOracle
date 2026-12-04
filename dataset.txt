@@ -1,0 +1,7 @@
+Projet : Taxi Oracle - prévision horaire des prises en charge des taxis jaunes à New York
+Source officielle : NYC Taxi & Limousine Commission (TLC) - Yellow Taxi Trip Records
+Lien : https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+Période effectivement utilisée : janvier à juin 2024 (6 fichiers mensuels Parquet)
+Références : taxi_zone_lookup.csv, Taxi Zone Shapefile/GeoJSON
+Téléchargement reproductible : python download_data.py --profile quick
+Remarque : les Parquet bruts ne sont pas inclus dans la remise (plusieurs centaines de Mo).
